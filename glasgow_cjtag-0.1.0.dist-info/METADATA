@@ -1,0 +1,6 @@
+Metadata-Version: 2.1
+Name: glasgow-cjtag
+Version: 0.1.0
+Summary: Glasgow Interface Explorer 2-pin cJTAG (IEEE 1149.7 OScan1) applets for TI CC13xx/CC26xx
+License: MIT
+Requires-Dist: glasgow

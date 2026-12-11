@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glasgow-cjtag"
+version = "0.1.0"
+description = "Glasgow Interface Explorer 2-pin cJTAG (IEEE 1149.7 OScan1) applets for TI CC13xx/CC26xx"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = []
+
+[project.entry-points."glasgow.applet"]
+cjtag-probe = "glasgow_cjtag.probe:CJTAGProbeApplet"
+cjtag-openocd = "glasgow_cjtag.openocd:CJTAGOpenOCDApplet"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["glasgow_cjtag*"]

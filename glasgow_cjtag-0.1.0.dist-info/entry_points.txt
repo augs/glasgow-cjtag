@@ -1,0 +1,3 @@
+[glasgow.applet]
+cjtag-probe = glasgow_cjtag.probe:CJTAGProbeApplet
+cjtag-openocd = glasgow_cjtag.openocd:CJTAGOpenOCDApplet
